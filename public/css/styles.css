@@ -1,21 +1,20 @@
 /* Calico Media marketing site */
 
 @font-face {
-  font-family: 'Inter';
-  src: url('../fonts/Inter-Regular.ttf') format('truetype');
+  font-family: "Inter";
+  src: url("../fonts/Inter-Regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Inter';
-  src: url('../fonts/Inter-Bold.ttf') format('truetype');
+  font-family: "Inter";
+  src: url("../fonts/Inter-Bold.woff2") format("woff2");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
-
 
 :root {
   --ink: #1f1a17;
@@ -831,9 +830,9 @@ textarea {
   }
 
   .card-grid {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 22px;
-}
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
 
   .feature-row {
     grid-template-columns: 1fr;
@@ -1079,7 +1078,6 @@ textarea {
     padding: 28px 0;
   }
 
-  .playbook-grid,
   .card-grid,
   .steps,
   .pricing-grid,
